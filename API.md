@@ -1,6 +1,6 @@
 Hose API : "http://localhost:5000";
 
-**### User**
+### **User**
 
 login : `${host}/api/auth/login`;
 - mongooseDB를 통해서 Login을 지원합니다.
@@ -17,7 +17,7 @@ allUser : `${host}/api/auth/allusers`;
 setAvatarRoute = `${host}/api/auth/setavatar`;
 - 아바타를 설정하는 API입니다.
 
-**### Message **
+### **Message**
 
 sendMessage : `${host}/api/messages/addmsg`;
 - message를 전송을 하며 전송한 메시지는 mongooseDB에 저장이 되고, 이후 socket을 통해서 관리가 됩니다.
